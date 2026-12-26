@@ -88,7 +88,7 @@ This repository is maintained by the operator of AIFast. Product statements, poi
 
 This snapshot was checked against https://www.aifast.hk/api/pricing and https://www.aifast.hk/api/announcements. The public catalog contains about 322 records and changes over time; the count is not a passing-test count.
 
-**Examples that can be checked directly:** qwen4-max, gpt-6.2-astra, gpt-6.2-sol, hy4-flash, gemini-4-hydrogen, gemini-4-carbon, and claude-fable-5-2. The account must return the exact ID and the user must select an OpenAI-compatible Chat Completions endpoint. This checker does not rewrite Gemini-native, Anthropic-native, or Responses requests.
+**Examples that can be checked directly:** gpt-6.3-astra, claude-opus-5-6, claude-sonnet-5-6, gemini-4-neon, deepseek-v4.1-flash, glm-5.4, kimi-k2.7-code, qwen3.5-plus, qwen4-max, gpt-6.2-astra, gpt-6.2-sol, hy4-flash, gemini-4-hydrogen, gemini-4-carbon, and claude-fable-5-2. The account must return the exact ID and the user must select an OpenAI-compatible Chat Completions endpoint. This checker does not rewrite Gemini-native, Anthropic-native, or Responses requests.
 
 **Specialized endpoints outside this Chat Completions checker:** scribe_v2, scribe_v3 (speech-to-text), doubao-seedance-2-5-flash-261115 (video), and doubao-seedream-5-5-261028 (image). Validate these with their dedicated endpoint and request schema instead of treating a Chat Completions failure as model unavailability.
 
